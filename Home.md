@@ -34,26 +34,3 @@ One of the key reasons for implementing adaptive cards in Teams chat is based on
 
 Adaptive cards present opportunities to request the information you need from the user directly, offering a simple and rapid means of capturing vital information.
 
-# New Power App risk assessment
-
-This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  When detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
-
-* To monitor the app.
-* To manage the app.
-
-In your organization, high-risk apps may need to be moved from a Personal productivity environment (default environment) to one that is managed by the support function. 
-
-_Possible ways to further develop this solution_
-
-I invite you to think about your current risk assessment process. Having insight into the apps that could have wider impact if they failed, or might need to be fully supported will often result in a more stable and predictable deployment of the Power Platform. Some ways that you could extend this solution:
-
-* Update the adaptive card options
-* Develop a process to move the app to a new environment (one that is managed or supported).
-* Record the assessment data in a Dataverse table
-
-### Screenshot of the adaptive card
-
-<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/Screenshot-new-app-detection-risk-assessment.png" width="500" height="auto"></img>
-
-# Overshared app management
-
