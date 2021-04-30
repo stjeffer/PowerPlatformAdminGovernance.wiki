@@ -4,7 +4,7 @@ Many customers require further information from app makers and need to understan
 
 ### Adaptive cards in Microsoft Teams chat
 
-Adaptive cards present exciting new opportunities to update processes like new Power App risk assessments. Customers that have deployed this sample have seen an improvement in compliance. Users are more receptive to a message in Microsoft Teams chat, where the required information is just a few clicks, as opposed to mail > form/ app based approaches.
+Adaptive cards present exciting new opportunities to update processes like new Power App risk assessments. Customers that have deployed this sample have seen an improvement in compliance. Users can be more receptive to a message in Microsoft Teams chat, where the required information is just a few clicks, as opposed to mail > form/ app based approaches.
 
 ### Sample functionality
 
