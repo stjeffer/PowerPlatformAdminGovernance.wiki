@@ -1,6 +1,6 @@
 # Introduction
 
-Part of my role as a Customer Engineer is having customer conversations on topics such as environment architecture, deployment, governance, and administration of the Power Platform.  Over the past several months, patterns have started to form in these conversations that fall into a few categories:
+Part of the role as a Customer Engineer is having customer conversations on topics such as environment architecture, deployment, governance, and administration of the Power Platform.  Over the past several months, patterns have started to form in these conversations that fall into a few categories:
 
 * Deployments lacking environment strategies.
 * Stalled deployment due to no governance.
