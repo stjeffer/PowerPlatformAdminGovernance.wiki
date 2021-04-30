@@ -11,7 +11,7 @@ These topics provided an opportunity to put together some example solutions for 
 * Advice/ guidance for maker communities: ‘Which environment should I build my app in?’
 * New connector request automation
 * _Over-shared app management_ 
-* _New app risk assessments_
+* _[New Power App risk assessment](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/New-Power-App-risk-assessment)_
 * Champions community academy
 * Finding help from the Champions community
 * _Reassigning orphaned apps_
