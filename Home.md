@@ -30,7 +30,7 @@ This solution contains several Power Automate flows demonstrating alternative ap
 
 ### Adaptive cards in Teams
 
-One of the key reasons for implementing adaptive cards in Teams chat is based on customer feedback, that _users spend more time in Teams than they do Outlook_. They are more likely to respond to an IM message, whereas responses to email can be delayed, and the common theme that customers ask for ways to make app makers more compliant makes adaptive cards in Teams chat an exciting area to explore.
+One of the key reasons for implementing adaptive cards in Teams chat is based on customer feedback, that _users spend a lot of time in Microsoft Teams_. They are more likely to respond to an IM message, whereas responses to email can be delayed, and the common theme that customers ask for ways to make app makers more compliant makes adaptive cards in Teams chat an exciting area to explore.
 
 Adaptive cards present opportunities to request the information you need from the user directly, offering a simple and rapid means of capturing vital information.
 
