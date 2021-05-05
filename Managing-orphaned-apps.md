@@ -29,7 +29,7 @@ You may look to implement this, or similar process in your organization. Some wa
 
 ### Screenshot of the adaptive card
 
-<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/Screenshot-new-app-detection-risk-assessment.png" width="500" height="auto"></img>
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/Introducing%20-%20orphaned%20app%20management%20screenshot.jpg" width="500" height="auto"></img>
 
 
 
