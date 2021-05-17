@@ -8,7 +8,7 @@ Part of the role as a Customer Engineer is having customer conversations on topi
 
 These topics provided an opportunity to put together some example solutions for the most common themes in conversations which are shared and distributed here. Please note these are examples, and as such come with no support:
 
-* _ [Advice/ guidance for maker communities: ‘Which environment should I build my app in?’](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/App-advisor)_
+* _[Advice/ guidance for maker communities: ‘Which environment should I build my app in?’](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/App-advisor)_
 * New connector request automation
 * _Over-shared app management_ 
 * _[New Power App risk assessment](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/New-Power-App-risk-assessment)_
