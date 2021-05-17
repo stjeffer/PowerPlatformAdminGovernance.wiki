@@ -14,7 +14,7 @@ These topics provided an opportunity to put together some example solutions for 
 * _[New Power App risk assessment](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/New-Power-App-risk-assessment)_
 * Champions community academy
 * Finding help from the Champions community
-* _Reassigning orphaned apps_
+* _[Reassigning or deleting orphaned apps](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/Managing-orphaned-apps)_
 
 _Some_ customers have existing processes that rely on email to notify app makers or line managers reading the mail and taking an action.  The uptake is usually low, often customers need to build follow up procedures in instances where the maker/ line manager has not fulfilled the action required of them.
 
