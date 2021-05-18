@@ -10,12 +10,12 @@ Customers go to great lengths in defining environment frameworks and data loss p
 
 ## How does your maker community know where to build their app? 
 
-The app advisor asks a series of weighted questions that help define which environment the maker should develop the app in.
-The questions cover audience size, data size and frequency of update, data exclusivity and connectors. The recommendation that the app advisor makes is dependent on the total score based on the answers selected by the maker.  It recommends an environment, and where applicable also starts an approval process where the users line manager must approve access to an environment.
+The app advisor is a Power Virtual Agent topic that asks a series of weighted questions to the user.  These help define which environment the maker should develop the app in.
+The questions cover audience size, data size and frequency of update, data exclusivity and the connectors required. The recommendation that the app advisor makes is dependent on the total score based on the answers selected by the maker.  It recommends an environment, and where applicable also starts an approval process where the users line manager must approve access to an environment.  The example topic and associated flow are based on the tiered risk model for environments.
 
 ### How does the app advisor work?
 
-The app advisor is one of a number of examples that are built into a Power Virtual Agent, so essentially the app advisor is a topic and Power Automate flow. The overarching PVA
+The app advisor is one of a number of examples that are built into a Power Virtual Agent, so essentially the app advisor is just a topic that collects  and Power Automate flow. The overarching PVA
 
 This flow runs with a schedule.  In the example, it is configured to run once per week. You can configure this to run more frequently if needed.  It iterates through all Power Apps in the default (personal productivity) environment and checks if the app owner user account is disabled.  Where this is detected, the line manager account is retrieved, and the adaptive card sent as a message (to the line manager).
 
