@@ -1,6 +1,6 @@
 # Managing new connector requests
 
-You have your environment architecture and DLP policies completed, but how do you handle requests where makers have valid use cases for connectors, but they don't fit into your pattern?  I'm sure you probably already have processes in place. This example solution demonstrates an alternative approach where we use Power Virtual Agents to gather the information needed to start a request for a new connector.
+You have your environment architecture and DLP policies completed. How do you handle requests where makers have valid use cases for connectors, but they don't fit into your pattern?  Maybe you already have processes in place. This example solution demonstrates an alternative approach where we use Power Virtual Agents to gather the information needed to start a request for a new connector.
 
 ## How does it work? 
 
@@ -11,7 +11,7 @@ The PVA gathers information from the bot user:
 - Environment name
 - Business justification
 
-This information is passed to a Power Automate Flow that saves the request information into Dataverse.  It also uses adaptive cards to notify the security team that a new request has been made, and waits for decision from the team.
+This information is passed to a Power Automate Flow that saves the request information into a Dataverse table.  It also uses adaptive cards to notify the security team that a new request has been made, and waits for decision from the team.
 
 If the security team approve the request, the request is passed onto the admin team who will implement the decision from the security team, one of two options:
 
