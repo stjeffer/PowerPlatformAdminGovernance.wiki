@@ -33,8 +33,15 @@ Adaptive cards present exciting new opportunities to update processes like new P
 
 ### Sample functionality
 
-The sample shows one way to iterate over the apps in an environment.  The flow is limited to one environment, the _Personal productivity/ default environment_ as many customers dedicate this to all employees, where connector availability is limited, but monitoring is key.  This link takes you to a YouTube video detailing the functionality, along with the actions that you should change to run it successfully in your organization.
+The sample shows one way to iterate over the apps in an environment.  The flow is limited to one environment, the _Personal productivity/ default environment_ as many customers dedicate this to all employees, where connector availability is limited, but monitoring is key.  [This link](https://youtu.be/60A0bwuDu1c) takes you to a YouTube video demonstrating the functionality, along with the actions that you should change to run it successfully in your organization.
 
 There are a few actions within the flow that you must update before running it successfully, which are explained in the configuration changes section below.
 
 ### Configuration changes
+
+Action | Configuration change
+------ | ------
+
+
+Action - Get Apps as Admin: You need to update the environment Id.
+Action - NotifyAdmins: 
