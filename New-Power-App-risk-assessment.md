@@ -25,17 +25,7 @@ I invite you to think about your current risk assessment process. Having insight
 
 
 
-
-
-
-
-
-
-
 -----
-
-
-
 
 ### Adaptive cards in Microsoft Teams chat
 
