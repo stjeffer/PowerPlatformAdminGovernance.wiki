@@ -44,6 +44,8 @@ The sample shows one way to iterate over the apps in an environment.  The flow i
 
 You will need to change, or consider implementing:
 
-* Environment name (Id) - either add your default environment (personal productivity) Id, or alternatively, if you have an inventory (in Dataverse, or maybe SharePoint) you will need to use this.
+Action/ object | Change
+------|------
+Environment name (Id) | Either add your default environment (personal productivity) Id, or alternatively, if you have an inventory (in Dataverse, or maybe SharePoint) you will need to use this.
+Teams - admin channel | As explained in the demonstration video, many customers are now using Microsoft Teams to drive their Centre of Excellence (CoE), with a channel representing each function of the CoE.  This example follows this, with a dedicated 'admin' channel for admin team members.
 
-* Teams - admin channel.  As explained in the demonstration video, many customers are now using Microsoft Teams to drive their Centre of Excellence (CoE), with a channel representing each function of the CoE.  This example follows this, with a dedicated 'admin' channel for admin team members.
