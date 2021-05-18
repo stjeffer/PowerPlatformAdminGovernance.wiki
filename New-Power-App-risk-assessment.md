@@ -39,9 +39,8 @@ There are a few actions within the flow that you must update before running it s
 
 ### Configuration changes
 
-Action | Configuration change
+Action/ object | Configuration change
 ------ | ------
-
-
-Action - Get Apps as Admin: You need to update the environment Id.
-Action - NotifyAdmins: 
+Get Apps as Admin | Update the environment Id.
+NotifyAdmins | Select the Team and Channel that you want exceptions to be sent to.
+Adaptive cards | You may want to change the options available to the app maker.  Use adaptivecards.io/designer to make changes.
