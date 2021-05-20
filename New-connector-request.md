@@ -1,6 +1,6 @@
 # Managing new connector requests
 
-You have your environment architecture and DLP policies completed. How do you handle requests where makers have valid use cases for connectors, but they don't fit into your pattern?  Maybe you already have processes in place. This example solution demonstrates an alternative approach where we use Power Virtual Agents to gather the information needed to start a request for a new connector.
+You have an environment architecture and DLP policies defined but, how do you handle exceptions where makers have valid use cases for connectors that don't fit into your pattern?  Maybe you already have processes in place. This example demonstrates an alternative approach where we use Power Virtual Agents to gather the information needed to start a request for a new connector.
 
 ## How does it work? 
 
