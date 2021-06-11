@@ -1,12 +1,12 @@
 # Introduction
 
-Part of the role as a Customer Engineer is having customer conversations on topics such as environment architecture, deployment, governance, and administration of the Power Platform.  Over the past several months, patterns have started to form in these conversations that fall into a few categories:
+The samples in this repository are designed to help with scenarios and processes where:
 
-* Deployments lacking environment strategies.
+* Deployments lack environment strategies.
 * Stalled deployment due to no governance.
 * Improving compliance to existing governance policies
 
-These conversations highlighted an opportunity to put together some example solutions for the most common themes in conversations which are shared and distributed here. Please note these are examples, and as such come with no support:
+These are examples, and as such come with no support:
 
 * _[Advice/ guidance for maker communities: ‘Which environment should I build my app in?’](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/App-advisor)_
 * New connector request automation
