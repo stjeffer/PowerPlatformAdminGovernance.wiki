@@ -4,4 +4,13 @@ Are you trying to set up a community?  What tools are you providing to ensure th
 
 ## Component overview  
 
-Dataverse tables
+The solution contains multiple components. The purpose of each is defined below:
+
+### Dataverse tables
+
+Column | Type and usage
+------|------
+AssistanceOffered | Whole number. This is populated when the champion registers the level of assistance that they are offering.  0 is no assistance, 1 is assistance in community discussions and email, 2 is hands-on assistance.
+Technology | Text. This is used to track which technologies champions have chosen to offer assistance in.
+
+
