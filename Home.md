@@ -3,10 +3,10 @@
 The samples in this repository are designed to help with scenarios and processes where:
 
 * Deployments lack environment strategies.
-* Stalled deployment due to no governance.
+* Stalled due to no governance.
 * Improving compliance to existing governance policies
 
-These are examples, and as such come with no support:
+These are examples demonstrating ways to implement proactive governance and administrative processes, and as such come with no support:
 
 * _[Advice/ guidance for maker communities: ‘Which environment should I build my app in?’](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/App-advisor)_
 * New connector request automation
