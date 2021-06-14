@@ -1,12 +1,12 @@
 # Introduction
 
-The samples in this repository are designed to help with scenarios and processes where:
+The samples in this repository are designed to help with the following scenarios and processes:
 
-* Deployments lack environment strategies.
-* Stalled due to no governance.
-* Improving compliance to existing governance policies
+* Complex environment strategies - makers do not understand where to build apps
+* Improving compliance to existing governance policies that have low compliance
+* Building a community of champions
 
-These are examples demonstrating ways to implement proactive governance and administrative processes, and as such come with no support:
+There are examples demonstrating how to implement proactive governance and administrative processes, and as such come with no support:
 
 * _[Advice/ guidance for maker communities: ‘Which environment should I build my app in?’](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/App-advisor)_
 * New connector request automation
@@ -16,7 +16,7 @@ These are examples demonstrating ways to implement proactive governance and admi
 * Finding help from the Champions community
 * _[Reassigning or deleting orphaned apps](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/Managing-orphaned-apps)_
 
-_Some_ customers have existing processes that rely on email to notify app makers or line managers reading the mail and taking an action.  The uptake is usually low, often customers need to build follow up procedures in instances where the maker/ line manager has not fulfilled the action required of them in an acceptable amount of time.
+_Some_ customers already have existing processes (that rely on email to notify app makers or line managers reading the mail and taking an action).  The uptake is invariably low, often customers need to implement follow up procedures where the maker/ line manager has not fulfilled the action required of them in an acceptable amount of time.
 
 The samples are packaged into solutions.  Below is an overview of the samples and where necessary, how to deploy them:
 
@@ -28,9 +28,22 @@ This solution contains several Power Automate flows demonstrating alternative ap
 * Overshared app management
 * _[Managing orphaned apps](https://github.com/stjeffer/PowerPlatformAdminGovernance/wiki/Managing-orphaned-apps)_
 
-### Adaptive cards in Teams
+#### Adaptive cards in Teams
 
 The cloud flows in this solution utilize adaptive cards in Teams chat.  One of the key reasons for this implementation is based on customer feedback, that _users spend a lot of time in Microsoft Teams_. They may be more likely to respond to an IM message, whereas responses to email can be delayed, and the common theme that customers ask for ways to make app makers more compliant makes adaptive cards in Teams chat an exciting area to explore.
 
 Adaptive cards present opportunities to request the information you need from the user directly, offering a simple and rapid means of capturing vital information.  The links above contain more details about the implementation, and where appropriate, links to videos demonstrating the capability and deployment requirements.
+
+### Champify
+
+Champify is a canvas app that can be used as a digital academy.  Ensuring that your champions network have the training and knowledge to support the wider community is key to their success.  The app itself provides an academy like experience, where upon graduation, champions can register the level of support that they can offer (advice in communities, help over email, hands-on assistance).  
+
+The solution contains:
+
+* Champify canvas app
+* Dataverse tables
+* Power Automate cloud flows
+* Excel spreadsheet
+
+Full deployment and setup details can be found here.
 
