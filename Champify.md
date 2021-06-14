@@ -8,6 +8,9 @@ The solution contains multiple components. The purpose of each is defined below:
 
 ### Dataverse tables
 
+#### Champs
+This table is used as a central register of your champions network.  It contains information about the technology that the champion has chosen to offer assistance in, and the level of help they can offer.  Below is detailed information about the Dataverse table.
+
 Column | Type and usage
 ------|------
 AssistanceOffered | Whole number. This is populated when the champion registers the level of assistance that they are offering.  0 is no assistance, 1 is assistance in community discussions and email, 2 is hands-on assistance.
