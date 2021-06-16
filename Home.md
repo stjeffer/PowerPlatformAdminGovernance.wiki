@@ -20,7 +20,7 @@ _Some_ customers already have existing processes (that rely on email to notify a
 
 The samples are packaged into solutions.  Below is an overview of the samples and where necessary, how to deploy them:
 
-### Solution name: Proactive governance examples
+## Solution: Proactive governance examples
 
 This solution contains several Power Automate flows demonstrating alternative approaches to some of the most common governance and administration processes: 
 
@@ -34,7 +34,7 @@ The cloud flows in this solution utilize adaptive cards in Teams chat.  One of t
 
 Adaptive cards present opportunities to request the information you need from the user directly, offering a simple and rapid means of capturing vital information.  The links above contain more details about the implementation, and where appropriate, links to videos demonstrating the capability and deployment requirements.
 
-### Champify
+## Solution: Champify
 
 Champify is a canvas app that can be used as a digital academy.  Ensuring that your champions network have the training and knowledge to support the wider community is key to their success.  The app itself provides an academy like experience, where upon graduation, champions can register the level of support that they can offer (advice in communities, help over email, hands-on assistance).  
 
