@@ -36,7 +36,7 @@ Adaptive cards present opportunities to request the information you need from th
 
 ## Solution: Champify
 
-Champify is a canvas app that can be used as a digital academy.  Ensuring that your champions network have the training and knowledge to support the wider community is key to their success.  The app itself provides an academy like experience, where upon graduation, champions can register the level of support that they can offer (advice in communities, help over email, hands-on assistance).  
+Champify is a solution, design to be used as a digital academy.  Ensuring that your champions network have the training and knowledge to support the wider community is key to their success.  The solution contains a canvas app providing an academy like experience, where upon graduation, champions can register the level of support that they can offer (advice in communities, help over email, hands-on assistance).  
 
 The solution contains:
 
