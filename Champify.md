@@ -1,6 +1,6 @@
 # What is Champify?
 
-Are you trying to set up a community?  What tools are you providing to ensure that your champions can learn the skills necessary to support your wider organization? Champify is an example the shows how to provide an academy like experience along with a Power Virtual Agent that helps app makers reach out to your network of champions.
+Are you trying to set up a community?  What tools are you providing to ensure that your champions can learn the skills necessary to support your wider organization? Champify is an example demonstrating how to provide an academy like experience along to ramp-up your champions, along with a Power Virtual Agent that helps app makers reach out to your network of champions.
 
 ## Component overview  
 
@@ -17,4 +17,13 @@ AssistanceOffered | Whole number. This is populated when the champion registers 
 Technology | Text. This is used to track which technologies champions have chosen to offer assistance in.
 Name | Text.  This is the email address of the champion.
 
+### Course
+Text. This table stores descriptive data about a course.  This is used in the course description screen.  During deployment, Data is imported into this table via an Excel spreadsheet.
 
+Column | Type and usage
+------|------
+CourseCode | Text. This is the identifier that you want to assign to your course.  An example: APP-01 (could represent Power Apps course, Id 1).
+CourseDescription | Text. Displays the description of your course.
+CourseLevel | Text. This helps identify what level of experience is required to complete the course. This is left as text to easily allow you to change based on your definition (example: Beginner, Intermediate, Advanced. Or 100, 200, 300).
+CourseTechnology | Text. Describes the technology that the course is for, example: Power Apps.
+CourseTitle | Text, primary name column.  This is the title of your course, example: 'Get started with Power Apps'
