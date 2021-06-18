@@ -7,6 +7,7 @@ Are you trying to set up a community?  What tools are you providing to ensure th
 The solution contains multiple components. The purpose of each is defined below:
 
 ### Dataverse tables
+Please note:  only custom columns are documented below - standard tables are omitted for brevity.
 
 #### Champs
 This table is used as a central register of your champions network.  It contains information about the technology that the champion has chosen to offer assistance in, and the level of help they can offer.  Below is detailed information about the Dataverse table.
@@ -27,3 +28,14 @@ CourseDescription | Text. Displays the description of your course.
 CourseLevel | Text. This helps identify what level of experience is required to complete the course. This is left as text to easily allow you to change based on your definition (example: Beginner, Intermediate, Advanced. Or 100, 200, 300).
 CourseTechnology | Text. Describes the technology that the course is for, example: Power Apps.
 CourseTitle | Text, primary name column.  This is the title of your course, example: 'Get started with Power Apps'
+
+### CourseContent
+This table contains the content for your course. Content should be curated, and the Excel spreadsheet populated with the following data:
+
+Column | Type and usage
+------|------
+Course | Lookup. This column is used to associate course content with the course.
+CourseCode | Text. Used to associate course content with the course.
+VideoDuration | Integer.  This represents the duration of the video.
+YouTubeThumbnailCode | Text. The thumbnail code for the video.
+YouTubeUrl | URL. The URL to the video
