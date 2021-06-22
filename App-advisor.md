@@ -15,6 +15,8 @@ Questions cover the audience size, data amount and frequency of update, data exc
 
 ### How does the app advisor work?
 
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/coe-appadvisor.jpg" width="500" height="auto"></img>
+
 The app advisor presents the bot user with a number of options provided by a series of leading questions.  Each option has an associated weight, so for example, a question that asks how many users will the app have is weighted:
 
 Option | Weight
