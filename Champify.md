@@ -114,8 +114,6 @@ Set-AppEnvironment | Not used in Champify
 New-TrialEnvironmentForDemo | Not used in Champify
 New-ServiceAccountExample | Not used in Champify
 New-PowerUserEnvironmentRequest | Not used in Champify
-Get-Champ | This flow is initialized via the Power Virtual Agent.  It iterates over the Champs Dataverse table and returns the first match depending on:
-* Assistance type required (Email support, Hands-on assistance)
-* Department, Office, City, Country
+Get-Champ | This flow is initialized via the Power Virtual Agent.  It iterates over the Champs Dataverse table and returns the first match depending on  Assistance type required (Email support, Hands-on assistance), and the user/ champ location (Department, Office, City, Country)
 [Deployment] - Reset CDS entity data | This removes all data from Champify related tables
 [Deployment] - Import course data into Champify | This imports data from the Excel spreadsheet (see Excel spreadsheet). The spreadsheet should be saved in your OneDrive for Business, and the locations (in this flow) should be updated to reflect.
