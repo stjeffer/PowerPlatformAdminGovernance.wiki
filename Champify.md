@@ -14,7 +14,16 @@ When they select a technology, they can select from a number of courses, startin
 
 <img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champifyCourseScreen.jpg" width="900" height="auto"></img>
 
-## Component overview  
+#### Course contents and progress screen
+Now the user has selected a course, they are taken to a screen containing curated video content that they need to focus on
+
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champify-contentScreen.jpg" width="900" height="auto"></img>
+
+## Course completion
+
+Upon completion of a champ level course, the user will be provided with an opportunity to register the level of support that they would like to offer the community.  In this example app, a reusable component is displayed. The logic to register the champion is not provided as there are multiple methods in which you intend on building a community. This provides you with an opportunity to think about what level of assistance your champions can offer, and how you want to store this data.
+
+## Solution - component details 
 
 The solution contains multiple components. The purpose of each is defined below:
 
@@ -69,3 +78,29 @@ Column | Type and usage
 ------|------
 Name | Text. This is the email address of the student
 
+### Power Virtual Agent
+
+There is also the opportunity to import the PVA bot into your environment.  The PVA bot that is included with this solution is used in other examples, so there are topics included that are not required for Champify, but are included in the solution for ease of packaging and maintenance.  The PVA bot (champify topics) are an example of how you can utilise your list of champions to help app makers find the type of assistance that they require.
+
+The topics are listed below:
+
+Topic | Description
+------|------
+Greeting | Modified OOTB topic. This topic has been modified to include a menu of skills that the bot can perform.
+Goodbye | OOTB topic
+Get help | Custom topic. There are no trigger phrases for this topic. It asks the user to select what level of assistance they are asking for.  Based on the selection, a Power Automate cloud flow is called, which iterates over the Champs table (see dataverse tables) and returns the closest champion (based on department, office, city, country) whom matches the level of assistance required.
+Common app processes | Custom topic. Not used in Champify
+App advice | Custom topic. Not used in Champify
+Lesson 4 - A topic with a condition, variables.. | OOTB topic
+Lesson 3 - A topic with a condition, variables.. | OOTB topic
+Lesson 2 - A simple topic with a condition.. | OOTB topic
+Lesson 1 - A simple topic.. | OOTB topic
+Escalate | OOTB topic
+End of conversation | OOTB topic
+Confirmed Success | OOTB topic
+Confirmed failure | OOTB topic
+Goodbye | OOTB topic
+Start over | OOTB topic
+Thank you | OOTB topic
+
+Escalate | OOTB Topic
