@@ -27,7 +27,7 @@ CourseCode | Text. This is the identifier that you want to assign to your course
 CourseDescription | Text. Displays the description of your course.
 CourseLevel | Text. This helps identify what level of experience is required to complete the course. This is left as text to easily allow you to change based on your definition (example: Beginner, Intermediate, Advanced. Or 100, 200, 300).
 CourseTechnology | Text. Describes the technology that the course is for, example: Power Apps.
-CourseTitle | Text, primary name column.  This is the title of your course, example: 'Get started with Power Apps'
+CourseTitle | Text. primary name column.  This is the title of your course, example: 'Get started with Power Apps'
 
 ### CourseContent
 This table contains the content for your course. Content should be curated, and the Excel spreadsheet populated with the following data:
@@ -39,3 +39,21 @@ CourseCode | Text. Used to associate course content with the course.
 VideoDuration | Integer.  This represents the duration of the video.
 YouTubeThumbnailCode | Text. The thumbnail code for the video.
 YouTubeUrl | URL. The URL to the video
+
+
+### CourseProgress
+This table tracks student progress through a course. When a student finishes a video, it is recorded in this table.
+
+Column | Type and usage
+------|------
+CourseCode | Text. The ID for the course that the student has completed content in.
+Name | This column stores the email address of the student .
+VideoId | GUID. This is the identifier of the video.
+
+### CourseStudent
+This table is used to track which courses students are working on.
+
+Column | Type and usage
+------|------
+Name | Text. This is the email address of the student
+
