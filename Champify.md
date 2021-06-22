@@ -2,6 +2,10 @@
 
 Are you trying to set up a community?  What tools are you providing to ensure that your champions can learn the skills necessary to support your wider organization? Champify is an example demonstrating how to provide an academy like experience along to ramp-up your champions, along with a Power Virtual Agent that helps app makers reach out to your network of champions.
 
+## Screenshots of canvas app
+
+Below is the start screen - the champ (in training :))
+
 ## Component overview  
 
 The solution contains multiple components. The purpose of each is defined below:
