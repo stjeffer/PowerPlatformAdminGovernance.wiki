@@ -4,7 +4,9 @@ Are you trying to set up a community?  What tools are you providing to ensure th
 
 ## Screenshots of canvas app
 
-Below is the start screen - the champ (in training :))
+Below is the start screen - the champ (in training :)). Here the champ selects the technology that they want to specialize in:
+
+
 
 ## Component overview  
 
