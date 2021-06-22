@@ -8,10 +8,10 @@ Customers go to great lengths in defining environment frameworks and data loss p
 * Risk based/ tiered approach to environments (personal productivity, power user, pro developer, custom)
 * Combination of all the above!
 
-## How does your maker community know where to build their app? 
+## Do your maker community know where to build their apps? 
 
-The app advisor is a Power Virtual Agent topic that asks a series of weighted questions to the user.  These help define which environment the maker should develop the app in.
-The questions cover audience size, data size and frequency of update, data exclusivity and the connectors required. The recommendation that the app advisor makes is dependent on the total score based on the answers selected by the maker.  It recommends an environment, and where applicable also starts an approval process where the users line manager must approve access to an environment.  The example topic and associated flow are based on the tiered risk model for environments.
+The app advisor is a Power Virtual Agent that asks a series of weighted questions to the bot user. These help define which environment the maker should develop the app in.
+Questions cover the audience size, data amount and frequency of update, data exclusivity and the connectors required. The recommendation that the app advisor makes is dependent on the total score based on the answers selected by the maker.  It recommends an environment, and where applicable also starts an approval process where the users line manager must approve access to an environment.  The example topic and associated flow are based on the tiered risk model for environments.
 
 ### How does the app advisor work?
 
