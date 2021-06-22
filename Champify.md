@@ -18,7 +18,7 @@ AssistanceOffered | Whole number. This is populated when the champion registers 
 Technology | Text. This is used to track which technologies champions have chosen to offer assistance in.
 Name | Text.  This is the email address of the champion.
 
-### Course
+#### Course
 Text. This table stores descriptive data about a course.  This is used in the course description screen.  During deployment, Data is imported into this table via an Excel spreadsheet.
 
 Column | Type and usage
@@ -29,7 +29,7 @@ CourseLevel | Text. This helps identify what level of experience is required to 
 CourseTechnology | Text. Describes the technology that the course is for, example: Power Apps.
 CourseTitle | Text. primary name column.  This is the title of your course, example: 'Get started with Power Apps'
 
-### CourseContent
+#### CourseContent
 This table contains the content for your course. Content should be curated, and the Excel spreadsheet populated with the following data:
 
 Column | Type and usage
@@ -41,7 +41,7 @@ YouTubeThumbnailCode | Text. The thumbnail code for the video.
 YouTubeUrl | URL. The URL to the video
 
 
-### CourseProgress
+#### CourseProgress
 This table tracks student progress through a course. When a student finishes a video, it is recorded in this table.
 
 Column | Type and usage
@@ -50,7 +50,7 @@ CourseCode | Text. The ID for the course that the student has completed content 
 Name | This column stores the email address of the student .
 VideoId | GUID. This is the identifier of the video.
 
-### CourseStudent
+#### CourseStudent
 This table is used to track which courses students are working on.
 
 Column | Type and usage
