@@ -15,15 +15,17 @@ The questions cover audience size, data size and frequency of update, data exclu
 
 ### How does the app advisor work?
 
-The app advisor is one of a number of examples that are built into a Power Virtual Agent, so essentially the app advisor is just a topic that collects  and Power Automate flow. The overarching PVA
+The app advisor presents the bot user with a number of options provided by a series of leading questions.  Each option has an associated weight, so for example, a question that asks how many users will the app have is weighted:
 
-This flow runs with a schedule.  In the example, it is configured to run once per week. You can configure this to run more frequently if needed.  It iterates through all Power Apps in the default (personal productivity) environment and checks if the app owner user account is disabled.  Where this is detected, the line manager account is retrieved, and the adaptive card sent as a message (to the line manager).
+Option | Weight
+------|------
+For myself only | Weight == 0
+For a small team | Weight == 1
+For my entire department or business function | Weight == 2
+For the entire organization | Weight == 3
 
-The line manager is presented with three options:
+The options that the bot user selects are stored in variables.  The variables are then passed to Power Automate, where a flow calculates the total score.  The score defines which environment the user should build their environment in.  This does mean that during the deployment, you need to consider your own environment framework and update the flow accordingly.
 
-* Do nothing - next time the flow runs, the manager will receive a new notification. This is useful, allowing the manager time to decide what to do.
-* Delete the app - as expected, this will delete the app from the environment.
-* Reassign the app - the manager can provide the email address of a new owner for the app.
 
 _Possible ways to further develop this solution_
 
