@@ -5,8 +5,10 @@ Are you trying to set up a community?  What tools are you providing to ensure th
 ## Screenshots of canvas app
 
 Below is the start screen - the champ (in training :)). Here the champ selects the technology that they want to specialize in:
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champify-startScreen.jpg" width="900" height="auto"></img>
 
-
+When they select a technology, they can select from a number of courses, starting at beginner level, working up to 'Champ':
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champifyCourseScreen.jpg" width="900" height="auto"></img>
 
 ## Component overview  
 
