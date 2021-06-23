@@ -7,17 +7,17 @@ Are you trying to set up a community?  What tools are you providing to ensure th
 #### Start screen
 Below is the start screen - the champ (in training :)). Here the champ selects the technology that they want to specialize in:
 
-<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champify-startScreen.jpg" width="900" height="auto"></img>
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/champify-startScreen.jpg" width="900" height="auto"></img>
 
 #### Course selection screen
 When they select a technology, they can select from a number of courses, starting at beginner level, working up to 'Champ':
 
-<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champifyCourseScreen.jpg" width="900" height="auto"></img>
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/champifyCourseScreen.jpg" width="900" height="auto"></img>
 
 #### Course contents and progress screen
 Now the user has selected a course, they are taken to a screen containing curated video content that they need to focus on
 
-<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/champify-contentScreen.jpg" width="900" height="auto"></img>
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/champify-contentScreen.jpg" width="900" height="auto"></img>
 
 ## Course completion
 
