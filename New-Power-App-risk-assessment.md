@@ -21,7 +21,7 @@ I invite you to think about your current risk assessment process. Having insight
 
 ### Screenshot of the adaptive card
 
-<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/Screenshot-new-app-detection-risk-assessment.png" width="500" height="auto"></img>
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/Screenshot-new-app-detection-risk-assessment.png" width="500" height="auto"></img>
 
 
 
