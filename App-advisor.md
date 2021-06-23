@@ -35,3 +35,12 @@ This example also accommodates the scenario where a user has been advised to dev
 Below is a screenshot illustrating how you can potentially build in approval processes:
 
 <img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/coe-appadvisor-kickoff.jpg" width="500" height="auto"></img>
+
+## Solution component overview
+
+The bot and associated flows have been packaged into a single solution. Below is a description of the various components.
+
+Component | Description | Implementation advice
+------|------|------
+Set-AppEnvironment | This flow is called directly from Power Virtual Agents. It takes the selections that the bot user has made and calculates the total score, based on weighting.  This is then passed back to the bot, where depending on the recommendation, specific topics are called. | You should review the flow logic, and update where appropriate for your environment framework.
+New-PowerUserEnvironmentRequest | This flow is called from Power Virtual Agents, where the bot user chooses to start an access approval request for an environment. | As processes differ between customers, this flow does not request access.  You should add in the actions required to match your approval request.
