@@ -1,6 +1,6 @@
 # What is the app advisor?
 
-Customers go to great lengths in defining environment frameworks and data loss prevention policies to ensure that apps are built in a location that is safe, correct and protects company data.  Some common implementations or approaches to environment include:
+Customers go to great lengths in defining environment frameworks and data loss prevention policies to ensure that apps are built in a location that is safe, correct and protects company data.  Some common implementations or approaches to environment architecture include:
 
 * Development, pre-production, production environments
 * Geographically distributed environments (US, UK)
