@@ -31,3 +31,7 @@ The options that the bot user selects are stored in variables.  The variables ar
 ### Building in process automation
 
 This example also accommodates the scenario where a user has been advised to develop their app in an environment that requires some form of approval.  The idea being to streamline the users experience.  In the case where the app advisor recommends that the app is developed in the 'Power User' environment (an environment that has approval requirements), the user is asked if they would like to start the approval process.  This is a great example of a concierge style bot that can augment your existing Centre of Excellence, and improve, or introduce new capabilities.
+
+Below is a screenshot illustrating how you can potentially build in approval processes:
+
+<img src="https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/coe-appadvisor-kickoff.jpg" width="500" height="auto"></img>
