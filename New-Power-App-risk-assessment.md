@@ -8,7 +8,14 @@ Traditional approaches to this use email as a means of requesting more informati
 
 ## New-PowerAppRiskAssessment
 The new Power App risk assessment flow is an example of a proactive process that uses adaptive cards in Teams chat to improve compliance.
-This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  Where detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
+This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  Where detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  
+
+The adaptive card presents two risk categories:
+
+* Defining the impact to the operations of the organization if the app fails
+* Defining the impact to customers if the app fails
+
+If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
 
 * To monitor the app.
 * To manage the app.
