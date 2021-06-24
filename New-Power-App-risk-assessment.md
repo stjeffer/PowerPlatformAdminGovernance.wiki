@@ -2,9 +2,13 @@
 
 ## Introduction
 
-Many organizations require that app makers provide information about apps to better understand the impact an app might have on the organization if it fails for any reason.  Traditional approaches to this use email as a means of requesting more information, sometimes containing a link to app registration forms or Power Apps.  The compliance for these approaches sometimes is very low, resulting in follow-up or reminder emails being sent periodically, until the app maker complies.
+Many organizations need app makers to provide information about their apps to better understand the impact an app might have on the organization if it fails for any reason. By implementing an assessment/ registration process, it enables closer monitoring of the apps that could be classed as presenting a higher risk and possibly even an opportunity to intervene and move an app to an environment that is better suited for its requirements.
 
-This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  When detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
+Traditional approaches to this use email as a means of requesting more information, sometimes containing a link to app registration forms or Power Apps.  The compliance for these approaches sometimes is very low, resulting in follow-up or reminder emails being sent periodically, until the app maker complies.
+
+## New-PowerAppRiskAssessment
+The new Power App risk assessment flow is an example of a proactive process that uses adaptive cards in Teams chat to improve compliance.
+This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  Where detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
 
 * To monitor the app.
 * To manage the app.
