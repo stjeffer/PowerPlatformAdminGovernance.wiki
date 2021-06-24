@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Many customers require further information from app makers and need to understand the impact an app might have on the organization if it fails for any reason.  Traditional approaches to this use email as a means of requesting more information, sometimes containing a link to app registration forms or Power Apps.  The compliance for these approaches sometimes is very low, resulting in follow-up or reminder emails being sent periodically, until the app maker complies.
+Many organizations require that app makers provide information about apps to better understand the impact an app might have on the organization if it fails for any reason.  Traditional approaches to this use email as a means of requesting more information, sometimes containing a link to app registration forms or Power Apps.  The compliance for these approaches sometimes is very low, resulting in follow-up or reminder emails being sent periodically, until the app maker complies.
 
 This flow runs every **24** hours to detect any new Power App created between the flow runtime and 24 hours previous.  When detected, it notifies the app creator via an adaptive card, requiring the app creator to assess the risk to the organization should the app develop a fault.  If the assessment classifies the app as high-risk to the business, the support team are notified and presented options: 
 
