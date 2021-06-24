@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Many customers already have processes in place to manage what happens when an app maker leaves an organization.  Through conversations with customers, many implement processes that rely heavily on Email.  This example flow demonstrates an alternative approach, using adaptive cards in Microsoft Teams chat.
+Many customers already have processes in place to manage what happens when a user leaves an organization.  Through conversations with customers, many implement processes that rely heavily on Email.  This example flow demonstrates an alternative approach, using adaptive cards in Microsoft Teams chat.
 
 ### Why adaptive cards?
 
@@ -24,8 +24,6 @@ You may look to implement this, or similar process in your organization. Some wa
 
 * Where manager selects 'delete app' you could add in an input box where the line manager must type the name of the app to confirm.
 * Logging and auditing - if you have the CoE starter kit deployed, you could log the deletion or reassignment of the app for auditing purposes.
-
-
 
 ### Screenshot of the adaptive card
 
