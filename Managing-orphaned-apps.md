@@ -47,3 +47,9 @@ Action/ object | Change
 Environment name (Id) | Either add your default environment (personal productivity) Id, or alternatively, if you have an inventory (in Dataverse, or maybe SharePoint) you will need to use this.
 Teams - admin channel | As explained in the demonstration video, many customers are now using Microsoft Teams to drive their Centre of Excellence (CoE), with a channel representing each function of the CoE.  This example follows this, with a dedicated 'admin' channel for admin team members. You could consider creating your own, or discarding this step.
 
+### Download the flow
+
+The following link can be used to download the .zip file:
+
+[Download here](https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/Manage-OrphanedApps_20210702103842.zip)
+
