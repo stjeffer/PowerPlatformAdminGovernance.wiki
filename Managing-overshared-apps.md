@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Oversharing, or limiting the number of users an app is shared with is a method of enforcing Power Platform governance in an environment where organizations wish to restrict the impact a failing app may have on an organization.  This  (method of enforcement) is most commonly implemented in 'personal productivity' or the 'default' environment, along with other traditional approaches, such as restrictions on the number of permitted connectors in the environment.
+Oversharing, or limiting the number of users an app is shared with is a method of enforcing Power Apps governance in an environment where organizations restrict the impact an un-managed app may have on an organization.  This  (method of enforcement) is most commonly implemented in 'personal productivity' or the 'default' environment, where citizen developers can create apps with guardrails in place. Other approaches, such as restrictions on the number of permitted connectors in the environment compliment oversharing management.
 
 This flow is an example of a proactive approach to identifying and managing apps that exceed a value set by the organization.  In this example, the limit is set to 20 users.  Where detected, the flow sends an adaptive card to the app owner to notify them of the breach in governance policy and provides two options:
 
@@ -11,7 +11,7 @@ This flow is an example of a proactive approach to identifying and managing apps
 
 ### Why adaptive cards?
 
-The compliance for Email driven approaches sometimes is very low, resulting in follow-up or reminder emails being sent periodically, until the app maker complies. Adaptive cards, sent through Teams chat seem to drive higher compliance, so using adaptive cards for critical governance processes is an exciting oportunity.
+The compliance for Email driven processes can be very low, resulting in follow-up or reminder emails being sent periodically, until the app maker complies. Adaptive cards, sent through Teams chat seem to drive higher compliance, so using adaptive cards for critical governance processes is an exciting opportunity.
 
 ### How does this flow work?
 
