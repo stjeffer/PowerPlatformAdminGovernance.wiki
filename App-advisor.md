@@ -55,3 +55,7 @@ Component | Description | Implementation advice
 Set-AppEnvironment | This flow is called directly from Power Virtual Agents. It takes the selections that the bot user has made and calculates the total score, based on weighting.  This is then passed back to the bot, where depending on the recommendation, specific topics are called. | You should review the flow logic, and update where appropriate for your environment framework.
 New-PowerUserEnvironmentRequest | This flow is called from Power Virtual Agents, where the bot user chooses to start an access approval request for an environment. | As processes differ between customers, this flow does not request access.  You should add in the actions required to match your approval request.
 Centre of Excellence | This is the Power Virtual Agent chat bot. It contains the topics that are required for the app advisor, and the approval request | You should review the connection to the cloud flows (above), and refactor any questions that are required for your organization.
+
+## Demonstration video
+
+[Please click here](https://youtu.be/qdjDQjlnE2I)
