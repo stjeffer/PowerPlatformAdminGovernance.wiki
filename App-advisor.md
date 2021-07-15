@@ -60,3 +60,7 @@ EnvironmentAccessRequest | This table is used in the example to store access req
 ## Demonstration video
 
 [Please click here](https://youtu.be/qdjDQjlnE2I)
+
+## Solution download
+
+[Please click here](https://github.com/stjeffer/PowerPlatformAdminGovernance/tree/main/src/App%20advisor)
