@@ -52,9 +52,10 @@ The bot and associated flows have been packaged into a single solution. Below is
 
 Component | Description | Implementation advice
 ------|------|------
-Set-AppEnvironment | This flow is called directly from Power Virtual Agents. It takes the selections that the bot user has made and calculates the total score, based on weighting.  This is then passed back to the bot, where depending on the recommendation, specific topics are called. | You should review the flow logic, and update where appropriate for your environment framework.
-New-PowerUserEnvironmentRequest | This flow is called from Power Virtual Agents, where the bot user chooses to start an access approval request for an environment. | As processes differ between customers, this flow does not request access.  You should add in the actions required to match your approval request.
-Centre of Excellence | This is the Power Virtual Agent chat bot. It contains the topics that are required for the app advisor, and the approval request | You should review the connection to the cloud flows (above), and refactor any questions that are required for your organization.
+Get-AppAdvisorRecommendation | This flow is called directly from Power Virtual Agents. It takes the selections that the bot user has made and calculates the total score, based on weighting.  This is then passed back to the bot, where depending on the recommendation, specific topics are called. | You should review the flow logic, and update where appropriate for your environment framework.
+New-ExampleEnvironmentAccessRequest | This flow is called from Power Virtual Agents, where the bot user chooses to start an access approval request for an environment. | This process creates a new request in a Dataverse for Teams table (EnvironmentAccessRequest).  This enables you to build your own approval process when a row is added to the table.
+App advisor - Example | This is the Power Virtual Agent chat bot. It contains the topics that are required for the app advisor, and the approval request | You should review the connection to the cloud flows (above), and refactor any questions that are required for your organization.
+EnvironmentAccessRequest | This table is used in the example to store access request data (for auditing purposes). | Check that the columns contain the appropriate or relevant details for your implementation. 
 
 ## Demonstration video
 
