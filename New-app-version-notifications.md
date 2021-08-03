@@ -11,7 +11,7 @@ When I click the button in the canvas app, a flow runs and sends my notification
 
 Example:
 
-https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/App-UpdateAdaptiveCard.jpg
+![Screenshot of an adaptive card containing feature update infomration](https://github.com/stjeffer/PowerPlatformAdminGovernance/blob/main/img/App-UpdateAdaptiveCard.jpg)
 
 ### Link to demo video - [here](https://www.youtube.com/watch?v=RVvyLeT3l2c)
 
